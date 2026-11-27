@@ -2,7 +2,11 @@ header nav [data-travel-nav] { display: inline-flex; align-items: center; gap: .
 header nav [data-travel-nav] svg { color: #e4bb55; flex: none; }
 @media (max-width: 900px) {
   .site-header:has(.mobile-menu),
-  .tourism-menu-open .site-header { z-index: 10001; }
+  .tourism-menu-open .site-header {
+    z-index: 10001;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
 }
 
 .footer-grid-three { grid-template-columns: 1.35fr .9fr 1.3fr !important; gap: clamp(2rem, 5vw, 5rem); }
